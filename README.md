@@ -1,0 +1,1 @@
+I finished the first project in the Odin project 
